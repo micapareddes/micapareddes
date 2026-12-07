@@ -1,15 +1,12 @@
 <div align="center">
 
-### Hi, I'm Mica! 
-#### A Frontend developer
+### Hi, I'm Mica!
 
-I use my design background to my advantage when I build.
-My strength is frontend, but I'm a full-stack developer who always looks to
-understand the product as a whole, because understanding it end to end helps me build better.
+I'm a Software Developer and Designer working at the intersection of design, technology and digital products.
+
+I enjoy understanding how things work, exploring problems and turning ideas into functional, thoughtful experiences. My background in design shapes the way I approach development: I care about the bigger picture just as much as the details.
 
 `React` · `Next.js` · `TypeScript` · `Tailwind CSS` · `Node.js` · `Django`
-
-**Open to remote roles worldwide**, </br>contact me if you are interested!
 
 ### 📩 micapareddes@gmail.com
 
